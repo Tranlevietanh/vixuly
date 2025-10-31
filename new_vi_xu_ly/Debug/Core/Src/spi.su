@@ -1,0 +1,15 @@
+../Core/Src/spi.c:33:6:start_timers	8	static
+../Core/Src/spi.c:38:6:gpio_init	32	static
+../Core/Src/spi.c:73:6:SPI_DELAY	16	static,ignoring_inline_asm
+../Core/Src/spi.c:79:6:transmit_one_byte	24	static
+../Core/Src/spi.c:100:6:transmit_data	24	static
+../Core/Src/spi.c:113:9:receive_one_byte	16	static
+../Core/Src/spi.c:131:6:receive_data	32	static
+../Core/Src/spi.c:137:6:transmit_receive_data	40	static
+../Core/Src/spi.c:155:6:readID	8	static
+../Core/Src/spi.c:163:6:writeEnable	8	static
+../Core/Src/spi.c:168:6:writeDisable	8	static
+../Core/Src/spi.c:173:7:readData	24	static
+../Core/Src/spi.c:190:7:fastRead	24	static
+../Core/Src/spi.c:207:6:sectorErase	24	static
+../Core/Src/spi.c:220:6:writeData	40	static

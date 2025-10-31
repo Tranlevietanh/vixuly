@@ -1,0 +1,15 @@
+../Core/Src/main.c:73:6:uart_send_byte	2
+../Core/Src/main.c:78:6:uart_receive_byte	2
+../Core/Src/main.c:85:6:uart_receive_line	4
+../Core/Src/main.c:100:6:uart_send_str	2
+../Core/Src/main.c:106:6:uart_send_hex	1
+../Core/Src/main.c:112:6:handle_uart_command	9
+../Core/Src/main.c:189:6:uart_start	1
+../Core/Src/main.c:198:5:main	1
+../Core/Src/main.c:252:6:SystemClock_Config	3
+../Core/Src/main.c:292:13:MX_CRC_Init	2
+../Core/Src/main.c:318:13:MX_TIM2_Init	4
+../Core/Src/main.c:363:13:MX_TIM4_Init	4
+../Core/Src/main.c:408:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:441:13:MX_GPIO_Init	1
+../Core/Src/main.c:499:6:Error_Handler	1
