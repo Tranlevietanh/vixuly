@@ -228,7 +228,7 @@ void writeData (uint32_t page, uint8_t offset, const char* inputString) {
 	TxBuffer[3] = (writeAddress)&0xFF;
 	uint8_t bytestoWrite = 252 - offset;
 	uint8_t len = strlen(inputString);
-    if (len > bytestoWrite) len = bytestoWrite; // Limit to available space
+    if (len > bytestoWrite) len = bytestoWrite; 
     for (uint8_t i = 0; i < len; ++i) {
         TxBuffer[i + 4] = (uint8_t)inputString[i];
     }
